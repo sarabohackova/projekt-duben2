@@ -1,0 +1,28 @@
+a {
+    color: black;
+    text-decoration: none;
+}
+a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+a:active {
+    color:rgb(60, 28, 110) ;
+}
+input[type="email"] {
+    border: 2px solid rgb(31, 11, 11);
+    padding: 10px;
+    border-radius: 8px;
+}
+input[type="email"]:focus {
+    border-color: green;
+    background-color: lightgreen;
+}
+input[type="email"]:invalid {
+    border-color: red;
+    background-color: rgb(211, 120, 155);
+}
+input[type="email"]:valid {
+    border-color:rgb(92, 128, 151);
+    background-color: rgb(165, 130, 204);
+}

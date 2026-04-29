@@ -1,0 +1,26 @@
+.login-form {
+    padding: 20px;
+    border-radius: 15px;
+
+}
+
+input {
+    box-sizing: border-box;
+    margin: 8px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 260px;
+    height: 42px;
+    padding: 8px 12px;
+     border: 1px solid gray;
+    }
+    input[type="submit"] {
+   
+    background-color: lightblue;
+    font-weight: bold;
+    cursor: pointer;
+    }
+
+

@@ -1,0 +1,24 @@
+.card {
+    background-color: bisque;
+    width: 550px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px
+}
+
+h1{
+    text-align: center;
+    color: rgb(3, 68, 125);
+
+}
+
+.blue {
+    color: rgb(219, 118, 135);
+    font-weight: bold;
+
+}
+.red {
+    color:blueviolet;
+    
+}
