@@ -1,0 +1,68 @@
+
+ input [type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: rgb(9, 9, 9);
+}
+li:first-child {
+    border: 2px solid black;
+}
+li:last-child {
+    border: 2px solid black;
+}
+li:nth-child(5) {
+    background-color: rgb(203, 152, 233);
+}
+li:nth-child(even) {
+    background-color: rgb(148, 151, 230);
+}
+.btn-demo {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background-color: rgb(189, 126, 193);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    cursor: pointer;
+ 
+    transition: background-color 250ms ease-in-out,
+                trnsform 250ms ease,
+                box-shadow 250ms ease;
+}
+.btn-demo:hover {
+    background-color: rgb(224, 117, 210);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(red, green, blue, alpha);
+}
+.card {
+   position: relative;
+   margin-top: 16px;
+   border: solid 1px rgb(244, 158, 241);
+   border-radius: 5px;
+   padding: 15px;
+   box-shadow: 0 4px 10px rgb(243, 127, 174);
+
+transition: transform 300ms ease-in-out,
+            border-cololr 300ms ease-in-out,
+            box-shadow 300ms ease-in-out;
+}
+ 
+.card:hover {
+    border-color: rgb(134, 33, 228);
+    transform: translateY(-10px);
+    box-shadow: 0 14px 50px rgb(37, 9, 139);
+}
+ 
+.badge{
+    position: relative;
+    top: 10px;
+    right: 10px;
+    background-color: rgb(165, 19, 99);
+    color: rgb(255, 255, 255);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+
+
+ 
